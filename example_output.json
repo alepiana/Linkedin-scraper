@@ -1,0 +1,60 @@
+{
+  "extraction_date": "2026-02-12T14:30:00",
+  "total_posts": 2,
+  "posts": [
+    {
+      "extracted_at": "2026-02-12T14:30:00",
+      "author": {
+        "name": "Andrew Ng",
+        "headline": "Founder of DeepLearning.AI, Co-founder of Coursera",
+        "profile_url": "https://www.linkedin.com/in/andrewyng"
+      },
+      "content": {
+        "text": "Excited to share our latest research on transformer architectures! We've developed a new approach that reduces training time by 40% while maintaining accuracy. Read more in our paper: https://arxiv.org/...",
+        "timestamp": "2 days ago",
+        "hashtags": ["#AI", "#MachineLearning", "#Research"],
+        "shared_article": {
+          "url": "https://arxiv.org/abs/2024.xxxxx",
+          "title": "Efficient Transformers: A New Architecture"
+        }
+      },
+      "engagement": {
+        "reactions": "1,234",
+        "comments": "56 comments"
+      },
+      "links": [
+        {
+          "url": "https://arxiv.org/abs/2024.xxxxx",
+          "text": "Read the paper"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://media.licdn.com/dms/image/...",
+          "alt": "Research diagram"
+        }
+      ]
+    },
+    {
+      "extracted_at": "2026-02-12T14:30:05",
+      "author": {
+        "name": "Yann LeCun",
+        "headline": "Chief AI Scientist at Meta",
+        "profile_url": "https://www.linkedin.com/in/yann-lecun"
+      },
+      "content": {
+        "text": "The future of AI is not just about scaling models, but about making them more efficient and interpretable. Here are 3 key principles we should focus on...",
+        "timestamp": "1 week ago",
+        "hashtags": ["#ArtificialIntelligence", "#DeepLearning"],
+        "shared_article": null
+      },
+      "engagement": {
+        "reactions": "3,456",
+        "comments": "123 comments"
+      },
+      "links": [],
+      "media": []
+    }
+  ]
+}
